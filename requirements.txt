@@ -1,0 +1,15 @@
+streamlit
+requests
+python-dotenv
+
+numpy
+pandas
+openpyxl
+
+faiss-cpu
+sentence-transformers
+PyMuPDF
+python-docx
+
+ollama
+tavily-python
